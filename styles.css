@@ -1,32 +1,10 @@
 /* Abdulrahman Ashraf — portfolio
-   Hand-written HTML and CSS, no frameworks, no external references.
-   Fonts are self-hosted woff2 (SIL OFL 1.1), see assets/fonts/. */
+   Hand-written HTML and CSS, no frameworks.
+   Fonts load from Google Fonts. */
 
 /* ---------- fonts ---------- */
 
-@font-face {
-  font-family: "Inter";
-  src: url("assets/fonts/inter-var.woff2") format("woff2-variations");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Instrument Serif";
-  src: url("assets/fonts/instrument-serif.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Plex Mono";
-  src: url("assets/fonts/plex-mono-500.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@100..900&family=Instrument+Serif&display=swap");
 
 /* ---------- tokens ---------- */
 
@@ -56,7 +34,7 @@
 
   --font-body: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-display: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-mono: "Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --font-ar: "Noto Naskh Arabic", "Segoe UI", Tahoma, "Geeza Pro", "Arabic Typesetting", sans-serif;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
