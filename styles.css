@@ -31,23 +31,23 @@
 /* ---------- tokens ---------- */
 
 :root {
-  --bg: #0b0a0f;
-  --bg-2: #121016;
-  --panel: #141218;
+  --bg: #081412;
+  --bg-2: #0d1d1a;
+  --panel: #102320;
   --line: rgba(255, 255, 255, 0.13);
   --line-soft: rgba(255, 255, 255, 0.07);
-  --text: #f5f3f0;
-  --muted: #a6a3ae;
-  --muted-dim: #8e8b96;
+  --text: #f2f7f6;
+  --muted: #a3b5b1;
+  --muted-dim: #8a9c98;
 
-  --lime: #c9f63b;
-  --purple: #6444f0;
-  --cream: #f4f1ea;
-  --orange: #f06129;
+  --lime: #74e0cf;
+  --purple: #185753;
+  --cream: #e7f6f4;
+  --orange: #248076;
 
-  --ink: #0b0a0f;
-  --ink-soft: rgba(11, 10, 15, 0.72);
-  --ink-line: rgba(11, 10, 15, 0.2);
+  --ink: #081412;
+  --ink-soft: rgba(8, 20, 18, 0.72);
+  --ink-line: rgba(8, 20, 18, 0.2);
 
   --radius: 26px;
   --radius-lg: 34px;
@@ -417,7 +417,7 @@ h1 .line-lime { color: var(--lime); }
   width: min(43%, 230px);
   border-radius: 20px;
   overflow: hidden;
-  background: #0b0a0f;
+  background: #081412;
   border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: 0 34px 60px -30px rgba(0, 0, 0, 0.9);
 }
@@ -535,10 +535,10 @@ h2 {
 
 .card-lime {
   --card-bg: var(--lime);
-  --card-num: rgba(11, 10, 15, 0.5);
-  --card-ink: #0b0a0f;
-  --card-line: rgba(11, 10, 15, 0.22);
-  --card-soft: rgba(11, 10, 15, 0.14);
+  --card-num: rgba(8, 20, 18, 0.5);
+  --card-ink: #081412;
+  --card-line: rgba(8, 20, 18, 0.22);
+  --card-soft: rgba(8, 20, 18, 0.14);
 }
 
 .card-purple {
@@ -551,18 +551,18 @@ h2 {
 
 .card-cream {
   --card-bg: var(--cream);
-  --card-num: rgba(11, 10, 15, 0.44);
-  --card-ink: #0b0a0f;
-  --card-line: rgba(11, 10, 15, 0.18);
-  --card-soft: rgba(11, 10, 15, 0.12);
+  --card-num: rgba(8, 20, 18, 0.44);
+  --card-ink: #081412;
+  --card-line: rgba(8, 20, 18, 0.18);
+  --card-soft: rgba(8, 20, 18, 0.12);
 }
 
 .card-orange {
   --card-bg: var(--orange);
-  --card-num: rgba(20, 10, 5, 0.48);
-  --card-ink: #140a05;
-  --card-line: rgba(20, 10, 5, 0.26);
-  --card-soft: rgba(20, 10, 5, 0.16);
+  --card-num: rgba(255, 255, 255, 0.62);
+  --card-ink: #ffffff;
+  --card-line: rgba(255, 255, 255, 0.3);
+  --card-soft: rgba(255, 255, 255, 0.2);
 }
 
 .project-body {
@@ -708,7 +708,7 @@ h2 {
   padding: 5px;
   border-radius: 18px;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  background: #0b0a0f;
+  background: #081412;
   box-shadow: 0 18px 34px -22px rgba(0, 0, 0, 0.75);
 }
 
@@ -717,7 +717,7 @@ h2 {
   width: 100%;
   height: auto;
   border-radius: 13px;
-  background: #0b0a0f;
+  background: #081412;
 }
 
 .shot-note {
@@ -801,7 +801,7 @@ h2 {
 }
 
 .stat-lime { color: var(--lime); }
-.stat-purple { color: #a78bff; }
+.stat-purple { color: var(--lime); }
 
 .stat-label {
   display: block;
