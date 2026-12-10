@@ -29,7 +29,31 @@
     items.forEach(function (el) { revealer.observe(el); });
   }
 
+  // Stat counters: count up once when scrolled into view. Final text is already in the HTML.
+  var counts = Array.prototype.slice.call(document.querySelectorAll(".count"));
+  if ("IntersectionObserver" in window && !reduce && counts.length) {
+    var run = function (el) {
+      var to = parseFloat(el.getAttribute("data-to"));
+      var dec = parseInt(el.getAttribute("data-dec") || "0", 10);
+      var start = null, dur = 1400;
+      var step = function (t) {
+        if (start === null) start = t;
+        var p = Math.min(1, (t - start) / dur);
+        el.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(dec);
+        if (p < 1) window.requestAnimationFrame(step);
+      };
+      window.requestAnimationFrame(step);
+    };
+    var counter = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { counter.unobserve(entry.target); run(entry.target); }
+      });
+    }, { threshold: 0.6 });
+    counts.forEach(function (el) { counter.observe(el); });
+  }
+
   // Which section the reader is in.
+
   var links = Array.prototype.slice.call(document.querySelectorAll(".site-nav a"));
   var sections = links
     .map(function (a) { return document.querySelector(a.getAttribute("href")); })
